@@ -2,7 +2,7 @@
   <img src="./assets/banner-portfolio.svg" width="100%" alt="Soumaya El Hatmi, Full-Stack Engineer (web and mobile) in Tangier, Morocco">
 </a>
 
-<p align="center">
+<p align="left">
   <a href="https://soumaya.elhatmi.com"><img alt="Portfolio" src="./assets/btn-portfolio.svg"></a>&nbsp;
   <a href="https://www.linkedin.com/in/soumaya-el-hatmi/"><img alt="LinkedIn" src="./assets/btn-linkedin.svg"></a>&nbsp;
   <a href="mailto:hatmisomaya@gmail.com"><img alt="Email" src="./assets/btn-email.svg"></a>
