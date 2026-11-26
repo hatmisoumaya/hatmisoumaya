@@ -3,9 +3,9 @@
 </a>
 
 <p align="center">
-  <a href="https://soumaya.elhatmi.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-soumaya.elhatmi.com-6366F1?style=for-the-badge&labelColor=000000&logo=safari&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/soumaya-el-hatmi/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&labelColor=000000&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjQuOTgiIGN5PSI0Ljk4IiByPSIyLjQiLz48cmVjdCB4PSIyLjkiIHk9IjguNiIgd2lkdGg9IjQuMiIgaGVpZ2h0PSIxMi40Ii8%2BPHBhdGggZD0iTTkuNiA4LjZoNHYxLjhjLjYtMS4xIDItMi4xIDQuMS0yLjEgNC4zIDAgNS4xIDIuOCA1LjEgNi41VjIxaC00LjJ2LTUuNGMwLTEuMyAwLTMtMS45LTNzLTIuMSAxLjQtMi4xIDIuOVYyMUg5LjZ6Ii8%2BPC9zdmc%2B"></a>
-  <a href="mailto:hatmisomaya@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say_hello-8B5CF6?style=for-the-badge&labelColor=000000&logo=gmail&logoColor=white"></a>
+  <a href="https://soumaya.elhatmi.com"><img alt="Portfolio" src="./assets/btn-portfolio.svg"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/soumaya-el-hatmi/"><img alt="LinkedIn" src="./assets/btn-linkedin.svg"></a>&nbsp;
+  <a href="mailto:hatmisomaya@gmail.com"><img alt="Email" src="./assets/btn-email.svg"></a>
 </p>
 
 <p align="center">
